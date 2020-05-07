@@ -1,6 +1,6 @@
 # Putting the device in ADB or FastBoot mode
 
-##Requirements
+## Requirements
 - USB-A to USB-A cable
 - Android platform tool (ADB/Fastboot). Grab [here](https://developer.android.com/studio/releases/platform-tools)
 - ADB USB Driver. RockChip specific drivers (with precoded VID/PID) are in [here](https://github.com/rockchip-linux/tools/raw/master/windows/DriverAssitant_v4.91.zip), but the reference Google drivers [here](https://developer.android.com/studio/run/win-usb) should also work.
