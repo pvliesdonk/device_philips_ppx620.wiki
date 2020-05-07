@@ -1,5 +1,7 @@
 # Custom Firmwares on Philips PicoPix Max (PPX620)
 
+On these Wiki pages I try to compile nuggets of information around custom firmware on the PPX620.
+
 ## Disclaimers:
 - Using a custom recovery and/or modding your device may very likely mess up your device in irreversible ways.
 - You *will* lose the automatic update functionality.
